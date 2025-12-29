@@ -1,2 +1,2 @@
 # finviz-scrapper
-Finviz Scrapper
+Custom Finviz Scrapper
